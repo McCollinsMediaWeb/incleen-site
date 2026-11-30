@@ -1,0 +1,328 @@
+{
+ "brand": "incleen",
+ "name": "Incleen",
+ "logo": "/brands/incleen/lg_incleen.webp",
+ "logoHeight": 30,
+ "amazonStore": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B",
+ "theme": {
+  "accent": "#0B63C9",
+  "accentDark": "#084C9C",
+  "tint": "#EEF4FB",
+  "ink": "#0B1B33",
+  "body": "#2A3547",
+  "font": "Manrope",
+  "headingWeight": "700",
+  "radius": 18,
+  "buttonShape": "pill",
+  "maxWidth": 1200
+ },
+ "contact": {
+  "whatsapp": "971589661171",
+  "whatsappDisplay": "+971 58 966 1171",
+  "email": "",
+  "deliveryNote": "Across the UAE"
+ },
+ "nav": {
+  "show": "yes",
+  "sticky": "yes",
+  "cta": "Trade enquiry",
+  "amazonLabel": "Amazon store"
+ },
+ "footer": {
+  "text": "Incleen. Cleaning sprays and sponges, UAE.",
+  "showAmazon": "yes"
+ },
+ "seo": {
+  "title": "Incleen | Spray, wipe, done",
+  "description": "Kitchen, bathroom, glass and disinfectant sprays in 750 ml trigger bottles, with sponges and cloths to match. Supplied to offices, cleaning companies and retailers across the UAE.",
+  "shareImage": ""
+ },
+ "sections": [
+  {
+   "id": "hero",
+   "type": "hero",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "text-left",
+   "tagline": "Spray, wipe, done",
+   "title": "Ready‑to‑use sprays for every surface in the building",
+   "arabic": "",
+   "lede": "Kitchen, bathroom, glass and disinfectant sprays in 750 ml trigger bottles, with sponges and cloths to match. Supplied to offices, cleaning companies and retailers across the UAE.",
+   "primaryLabel": "Request trade pricing",
+   "secondaryLabel": "Shop on Amazon",
+   "secondaryLink": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B",
+   "imageHeight": 460,
+   "images": [
+    {
+     "src": "/brands/incleen/in_glass.webp",
+     "height": 78
+    },
+    {
+     "src": "/brands/incleen/in_kitchen.webp",
+     "height": 86
+    },
+    {
+     "src": "/brands/incleen/in_sanit.webp",
+     "height": 80
+    },
+    {
+     "src": "/brands/incleen/in_bath.webp",
+     "height": 74
+    },
+    {
+     "src": "/brands/incleen/in_sponge.webp",
+     "height": 26
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "type": "facts",
+   "visible": true,
+   "background": "white",
+   "padding": "compact",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "row",
+   "items": [
+    {
+     "value": "750 ml",
+     "label": "Trigger spray bottles"
+    },
+    {
+     "value": "5",
+     "label": "Product families"
+    },
+    {
+     "value": "No mixing",
+     "label": "Ready to use from the bottle"
+    },
+    {
+     "value": "Packs of 2 and 3",
+     "label": "For shelves and stock rooms"
+    }
+   ]
+  },
+  {
+   "id": "categories",
+   "type": "categories",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "categories",
+   "menuLabel": "Categories",
+   "layout": "cards",
+   "title": "One spray for each job",
+   "subtitle": "Each bottle is labelled by room, so cleaning teams pick the right one without reading the back.",
+   "items": [
+    {
+     "name": "Kitchen care",
+     "desc": "Kitchen cleaner for counters, hobs and splashbacks",
+     "image": "/brands/incleen/in_kitchen.webp",
+     "link": ""
+    },
+    {
+     "name": "Bathroom care",
+     "desc": "Bleach-free spray for tiles, basins and soap scum",
+     "image": "/brands/incleen/in_bath.webp",
+     "link": ""
+    },
+    {
+     "name": "Glass and surfaces",
+     "desc": "Streak-free glass cleaner, standard and Max Power",
+     "image": "/brands/incleen/in_glass.webp",
+     "link": ""
+    },
+    {
+     "name": "Sanitiser",
+     "desc": "Disinfectant spray for handles, desks and shared surfaces",
+     "image": "/brands/incleen/in_sanit.webp",
+     "link": ""
+    },
+    {
+     "name": "Sponges and cloths",
+     "desc": "Scrub sponges and cellulose cloths, packs of 10",
+     "image": "/brands/incleen/in_cloth.webp",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "type": "products",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "range",
+   "menuLabel": "Range",
+   "layout": "4",
+   "title": "The range",
+   "subtitle": "The products below are the core lines. Every spray is 750 ml and ready to use.",
+   "linkLabel": "View on Amazon",
+   "cardStyle": "plain",
+   "items": [
+    {
+     "name": "Kitchen cleaner",
+     "size": "750 ml spray",
+     "code": "",
+     "image": "/brands/incleen/in_kitchen.webp",
+     "link": "https://www.amazon.ae/dp/B0FR2JBXHX"
+    },
+    {
+     "name": "Bathroom cleaner, bleach free",
+     "size": "750 ml spray",
+     "code": "",
+     "image": "/brands/incleen/in_bath.webp",
+     "link": "https://www.amazon.ae/dp/B0GNNZMNCX"
+    },
+    {
+     "name": "Glass cleaner",
+     "size": "750 ml spray",
+     "code": "",
+     "image": "/brands/incleen/in_glass.webp",
+     "link": "https://www.amazon.ae/dp/B0FRB2TTGV"
+    },
+    {
+     "name": "Disinfectant sanitiser spray",
+     "size": "750 ml spray",
+     "code": "",
+     "image": "/brands/incleen/in_sanit.webp",
+     "link": "https://www.amazon.ae/dp/B0FR2HQ9KR"
+    },
+    {
+     "name": "Max Power glass cleaner",
+     "size": "750 ml, pack of 2",
+     "code": "",
+     "image": "/brands/incleen/in_glass2.webp",
+     "link": "https://www.amazon.ae/dp/B0GBX2T7VW"
+    },
+    {
+     "name": "Cleaning set",
+     "size": "3 x 750 ml: disinfectant, all purpose, kitchen",
+     "code": "",
+     "image": "/brands/incleen/in_set.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Multi-purpose scrub sponges",
+     "size": "Pack of 10",
+     "code": "",
+     "image": "/brands/incleen/in_sponge.webp",
+     "link": "https://www.amazon.ae/dp/B0HK4BTXKZ"
+    },
+    {
+     "name": "Cellulose sponge cloth",
+     "size": "18 x 20 cm, pack of 10",
+     "code": "",
+     "image": "/brands/incleen/in_cloth.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    }
+   ],
+   "note": "Pack sizes and variants as listed on the Incleen Amazon store. Trade customers can order by carton."
+  },
+  {
+   "id": "business",
+   "type": "lists",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "business",
+   "menuLabel": "For business",
+   "layout": "two-column",
+   "title": "For teams that clean every day",
+   "subtitle": "Trigger sprays suit sites where many people clean and nobody has time to dilute. Trade accounts buy by the carton.",
+   "leftTitle": "Who we supply",
+   "leftItems": [
+    {
+     "title": "Offices and co-working",
+     "text": "Pantry, washroom and desk cleaning"
+    },
+    {
+     "title": "Cleaning and facilities companies",
+     "text": "Kit for teams across multiple sites"
+    },
+    {
+     "title": "Supermarkets and retailers",
+     "text": "Shelf-ready single bottles and multipacks"
+    },
+    {
+     "title": "Hotels and serviced apartments",
+     "text": "Housekeeping trolleys and room turnover"
+    }
+   ],
+   "rightTitle": "What trade accounts get",
+   "rightItems": [
+    {
+     "title": "Carton pricing",
+     "text": "Priced on your monthly volume"
+    },
+    {
+     "title": "Mixed cartons",
+     "text": "Combine sprays and sponges in one order"
+    },
+    {
+     "title": "Repeat orders",
+     "text": "Set a monthly delivery so stock does not run out"
+    },
+    {
+     "title": "Reseller terms",
+     "text": "Separate pricing for distributors and shops"
+    }
+   ]
+  },
+  {
+   "id": "enquiry",
+   "type": "enquiry",
+   "visible": true,
+   "background": "dark",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "anchor": "enquiry",
+   "layout": "split",
+   "title": "Get trade pricing",
+   "subtitle": "Tell us what you need and roughly how much you use each month. We reply on WhatsApp with carton pricing and delivery terms.",
+   "businessTypes": [
+    "Office or co-working",
+    "Cleaning or facilities company",
+    "Supermarket or retailer",
+    "Hotel or apartments",
+    "Distributor",
+    "Other"
+   ],
+   "productOptions": [
+    "Kitchen care",
+    "Bathroom care",
+    "Glass and surfaces",
+    "Sanitiser",
+    "Sponges and cloths"
+   ],
+   "volumeUnit": "cartons",
+   "buttonLabel": "Send on WhatsApp",
+   "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
+  },
+  {
+   "id": "amazon",
+   "type": "cta",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "boxed",
+   "title": "Buying for home?",
+   "subtitle": "The full Incleen range is on Amazon.ae with fast delivery.",
+   "buttonLabel": "Visit the Amazon store",
+   "buttonLink": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+  }
+ ]
+}
