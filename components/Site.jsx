@@ -73,7 +73,57 @@ function Facts({ s }) {
   );
 }
 
-function Categories({ s }) {
+function Categories({ s, site }) {
+  if (s.layout === 'tiles') {
+    const parseSizes = (v) =>
+      Array.isArray(v)
+        ? v.filter(Boolean)
+        : String(v || '').split(',').map((x) => x.trim()).filter(Boolean);
+    const linkLabel = s.linkLabel || 'View range';
+    return (
+      <div className="wrap">
+        <div className={`cat-head ${s.align === 'center' ? 'center' : ''}`}>
+          <div>
+            {s.eyebrow ? <p className="tag">{s.eyebrow}</p> : null}
+            {s.title ? <h2>{s.title}</h2> : null}
+            {s.subtitle ? <p className="sub">{s.subtitle}</p> : null}
+          </div>
+          {s.ctaLabel ? (
+            <a className="btn btn-o" href={s.ctaLink || site.amazonStore || '#'} target="_blank" rel="noopener">{s.ctaLabel}</a>
+          ) : null}
+        </div>
+        <div className="cg-tiles">
+          {(s.items || []).map((c, i) => {
+            const tags = parseSizes(c.sizes);
+            const href = c.link || '#range';
+            const external = /^https?:\/\//i.test(href);
+            const inner = (
+              <>
+                <div className="cat-img">
+                  {c.image ? <img src={c.image} alt={c.name || ''} loading="lazy" /> : <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>}
+                </div>
+                <div className="cat-body">
+                  <b>{c.name}</b>
+                  {c.desc ? <p className="cat-desc">{c.desc}</p> : null}
+                  {tags.length > 0 ? (
+                    <div className="cat-tags">
+                      {tags.map((t, j) => <span key={j}>{t}</span>)}
+                    </div>
+                  ) : null}
+                  {linkLabel ? <em>{linkLabel} <span aria-hidden="true">→</span></em> : null}
+                </div>
+              </>
+            );
+            return (
+              <a className="cat-tile" key={i} href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>
+                {inner}
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="wrap">
       <Head s={s} />

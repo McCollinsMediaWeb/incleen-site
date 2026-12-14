@@ -1,6 +1,6 @@
 {
  "brand": "incleen",
- "seedVersion": 2,
+ "seedVersion": 3,
  "name": "Incleen",
  "logo": "/brands/incleen/lg_incleen.webp",
  "logoHeight": 30,
@@ -98,39 +98,69 @@
    "inMenu": "yes",
    "anchor": "categories",
    "menuLabel": "Categories",
-   "layout": "cards",
-   "title": "One spray for each job",
-   "subtitle": "Each bottle is labelled by room, so cleaning teams pick the right one without reading the back.",
+   "layout": "tiles",
+   "eyebrow": "Shop by category",
+   "title": "Find the right Incleen for the job",
+   "subtitle": "750 ml sprays for daily cleaning, and 5 L and 20 L packs for sites that clean every day. Every 5 L also comes in packs of 4.",
+   "ctaLabel": "Shop on Amazon",
+   "ctaLink": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B",
+   "linkLabel": "View range",
    "items": [
     {
      "name": "Kitchen care",
-     "desc": "Kitchen cleaner for counters, hobs and splashbacks",
-     "image": "/brands/incleen/in_kitchen.webp",
-     "link": ""
+     "desc": "Grease and food spills on counters, hobs and dishes",
+     "sizes": "750 ml, 5 L, 20 L",
+     "image": "/brands/incleen/tiles/kitchen-care.webp",
+     "link": "#range"
     },
     {
      "name": "Bathroom care",
-     "desc": "Bleach-free spray for tiles, basins and soap scum",
-     "image": "/brands/incleen/in_bath.webp",
-     "link": ""
+     "desc": "Bleach-free clean for tiles, basins and soap scum",
+     "sizes": "750 ml",
+     "image": "/brands/incleen/tiles/bathroom-care.webp",
+     "link": "#range"
     },
     {
      "name": "Glass and surfaces",
-     "desc": "Streak-free glass cleaner, standard and Max Power",
-     "image": "/brands/incleen/in_glass.webp",
-     "link": ""
+     "desc": "Streak-free shine on glass, mirrors and steel",
+     "sizes": "750 ml",
+     "image": "/brands/incleen/tiles/glass-and-surfaces.webp",
+     "link": "#range"
     },
     {
-     "name": "Sanitiser",
-     "desc": "Disinfectant spray for handles, desks and shared surfaces",
-     "image": "/brands/incleen/in_sanit.webp",
-     "link": ""
+     "name": "Disinfectants",
+     "desc": "Kills 99% of germs on handles, desks and shared areas",
+     "sizes": "750 ml, 5 L",
+     "image": "/brands/incleen/tiles/disinfectants.webp",
+     "link": "#range"
+    },
+    {
+     "name": "Floor care",
+     "desc": "Antibacterial floor cleaner for daily mopping",
+     "sizes": "5 L, 20 L",
+     "image": "/brands/incleen/tiles/floor-care.webp",
+     "link": "#range"
+    },
+    {
+     "name": "Hand wash",
+     "desc": "Liquid and foam hand wash to refill dispensers",
+     "sizes": "5 L, 20 L",
+     "image": "/brands/incleen/tiles/hand-wash.webp",
+     "link": "#range"
+    },
+    {
+     "name": "Multipurpose",
+     "desc": "One cleaner for most hard surfaces",
+     "sizes": "750 ml, 5 L, 20 L",
+     "image": "/brands/incleen/tiles/multipurpose.webp",
+     "link": "#range"
     },
     {
      "name": "Sponges and cloths",
      "desc": "Scrub sponges and cellulose cloths, packs of 10",
-     "image": "/brands/incleen/in_cloth.webp",
-     "link": ""
+     "sizes": "Pack of 10",
+     "image": "/brands/incleen/tiles/sponges-and-cloths.webp",
+     "link": "#range"
     }
    ]
   },
