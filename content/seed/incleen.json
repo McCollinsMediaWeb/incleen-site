@@ -1,5 +1,6 @@
 {
  "brand": "incleen",
+ "seedVersion": 2,
  "name": "Incleen",
  "logo": "/brands/incleen/lg_incleen.webp",
  "logoHeight": 30,
@@ -46,7 +47,7 @@
    "padding": "normal",
    "align": "left",
    "inMenu": "no",
-   "layout": "text-left",
+   "layout": "banner",
    "tagline": "Spray, wipe, done",
    "title": "Ready‑to‑use sprays for every surface in the building",
    "arabic": "",
@@ -54,29 +55,10 @@
    "primaryLabel": "Request trade pricing",
    "secondaryLabel": "Shop on Amazon",
    "secondaryLink": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B",
+   "desktopImage": "/brands/incleen/hero-banner-desktop.jpg",
+   "mobileImage": "/brands/incleen/hero-banner-mobile.jpg",
    "imageHeight": 460,
-   "images": [
-    {
-     "src": "/brands/incleen/in_glass.webp",
-     "height": 78
-    },
-    {
-     "src": "/brands/incleen/in_kitchen.webp",
-     "height": 86
-    },
-    {
-     "src": "/brands/incleen/in_sanit.webp",
-     "height": 80
-    },
-    {
-     "src": "/brands/incleen/in_bath.webp",
-     "height": 74
-    },
-    {
-     "src": "/brands/incleen/in_sponge.webp",
-     "height": 26
-    }
-   ]
+   "images": []
   },
   {
    "id": "facts",

@@ -26,6 +26,7 @@ body{margin:0}
 .site .bg-accent .btn-a{background:#fff;color:var(--a);border-color:#fff}
 .site .bg-accent .btn-o,.site .bg-dark .btn-o{color:#fff;border-color:#fff}
 .site .t-hero.band{padding-bottom:0}
+.site .t-hero-banner.band{padding:0}
 .site .t-facts.band{padding:0}
 
 /* buttons */
@@ -64,6 +65,16 @@ body{margin:0}
 .site .hs{position:relative;display:flex;align-items:flex-end;justify-content:center}
 .site .hs img{height:100%;width:auto;max-width:none;position:relative;z-index:1;filter:drop-shadow(0 10px 8px rgba(0,0,0,.12));will-change:transform}
 .site .hs i{position:absolute;bottom:-8px;left:-6%;right:-6%;height:18px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.22),transparent 70%)}
+.site .hero-banner{padding-top:0;gap:0}
+.site .hero-banner .ht{padding:clamp(32px,6vw,52px) 0 28px}
+.site .hero-media{position:relative;overflow:hidden}
+.site .hero-media picture,.site .hero-media img{display:block;width:100%;height:auto}
+@media(min-width:900px){
+  .site .hero-banner{grid-template-columns:1.05fr .95fr;gap:clamp(28px,3.5vw,52px);align-items:stretch}
+  .site .hero-banner .ht{display:flex;flex-direction:column;justify-content:center;padding:clamp(44px,5.5vw,76px) 0}
+  .site .hero-media{min-height:460px}
+  .site .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+}
 
 /* facts */
 .site .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}

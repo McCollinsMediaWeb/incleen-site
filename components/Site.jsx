@@ -19,8 +19,12 @@ function Head({ s }) {
 }
 
 function Hero({ s, site, enquiryId }) {
+  const isBanner = s.layout === 'banner';
+  const desktopImg = s.desktopImage || s.mobileImage || '';
+  const mobileImg = s.mobileImage || s.desktopImage || '';
   const imgs = (s.images || []).filter((i) => i && i.src);
-  const showImgs = s.layout !== 'text-only' && imgs.length > 0;
+  const showBanner = isBanner && !!(desktopImg || mobileImg);
+  const showImgs = !isBanner && s.layout !== 'text-only' && imgs.length > 0;
   return (
     <div className={`wrap hero hero-${s.layout || 'text-left'}`}>
       <div className="ht">
@@ -35,6 +39,14 @@ function Hero({ s, site, enquiryId }) {
           ) : null}
         </div>
       </div>
+      {showBanner ? (
+        <div className="hero-media">
+          <picture>
+            {desktopImg ? <source media="(min-width: 900px)" srcSet={desktopImg} /> : null}
+            <img src={mobileImg} alt={s.title || site.name || ''} />
+          </picture>
+        </div>
+      ) : null}
       {showImgs ? (
         <div className="shelf" style={{ height: `clamp(240px, 36vw, ${Number(s.imageHeight) || 440}px)` }}>
           {imgs.map((im, i) => (
@@ -227,7 +239,7 @@ export default function Site({ site, preview = false }) {
           const C = RENDER[s.type];
           if (!C) return null;
           return (
-            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
+            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type}${s.type === 'hero' && s.layout === 'banner' ? ' t-hero-banner' : ''} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
               <C s={s} site={site} enquiryId={enquiryId} />
             </section>
           );
