@@ -1,6 +1,6 @@
 {
  "brand": "incleen",
- "seedVersion": 3,
+ "seedVersion": 4,
  "name": "Incleen",
  "logo": "/brands/incleen/lg_incleen.webp",
  "logoHeight": 30,
@@ -19,9 +19,9 @@
  },
  "contact": {
   "whatsapp": "971589661171",
-  "whatsappDisplay": "+971 58 966 1171",
+  "whatsappDisplay": "",
   "email": "",
-  "deliveryNote": "Across the UAE"
+  "deliveryNote": ""
  },
  "nav": {
   "show": "yes",
@@ -30,12 +30,12 @@
   "amazonLabel": "Amazon store"
  },
  "footer": {
-  "text": "Incleen. Cleaning sprays and sponges, UAE.",
+  "text": "Incleen. Cleaning sprays and sponges.",
   "showAmazon": "yes"
  },
  "seo": {
   "title": "Incleen | Spray, wipe, done",
-  "description": "Kitchen, bathroom, glass and disinfectant sprays in 750 ml trigger bottles, with sponges and cloths to match. Supplied to offices, cleaning companies and retailers across the UAE.",
+  "description": "Kitchen, bathroom, glass and disinfectant sprays in 750 ml trigger bottles, with sponges and cloths to match. Supplied to offices, cleaning companies and retailers.",
   "shareImage": ""
  },
  "sections": [
@@ -51,12 +51,14 @@
    "tagline": "Spray, wipe, done",
    "title": "Ready‑to‑use sprays for every surface in the building",
    "arabic": "",
-   "lede": "Kitchen, bathroom, glass and disinfectant sprays in 750 ml trigger bottles, with sponges and cloths to match. Supplied to offices, cleaning companies and retailers across the UAE.",
+   "lede": "Kitchen, bathroom, glass and disinfectant sprays in 750 ml trigger bottles, with sponges and cloths to match. Supplied to offices, cleaning companies and retailers.",
    "primaryLabel": "Request trade pricing",
    "secondaryLabel": "Shop on Amazon",
    "secondaryLink": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B",
-   "desktopImage": "/brands/incleen/hero-banner-desktop.jpg",
-   "mobileImage": "/brands/incleen/hero-banner-mobile.jpg",
+   "wideImage": "/brands/incleen/hero-full-desktop-wide.jpg",
+   "desktopImage": "/brands/incleen/hero-full-desktop.jpg",
+   "mobileImage": "/brands/incleen/hero-full-mobile.jpg",
+   "imageAlt": "Incleen kitchen, all purpose, glass, disinfectant and bathroom sprays on a kitchen counter",
    "imageHeight": 460,
    "images": []
   },
@@ -85,6 +87,51 @@
     {
      "value": "Packs of 2 and 3",
      "label": "For shelves and stock rooms"
+    }
+   ]
+  },
+  {
+   "id": "featured",
+   "type": "featured",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "carousel",
+   "ariaLabel": "Featured Incleen products",
+   "slides": [
+    {
+     "title": "Lift grease off the hob with Incleen kitchen cleaner",
+     "subtitle": "Ready-to-use 750 ml spray, also in packs of 2 and 12.",
+     "buttonLabel": "Get pricing",
+     "buttonLink": "#enquiry",
+     "desktopImage": "/brands/incleen/featured-1-desktop.webp",
+     "mobileImage": "/brands/incleen/featured-1-mobile.webp"
+    },
+    {
+     "title": "Leave bathrooms spotless with bleach-free Incleen",
+     "subtitle": "Bathroom cleaner, 750 ml spray and cartons of 12.",
+     "buttonLabel": "Get pricing",
+     "buttonLink": "#enquiry",
+     "desktopImage": "/brands/incleen/featured-2-desktop.webp",
+     "mobileImage": "/brands/incleen/featured-2-mobile.webp"
+    },
+    {
+     "title": "Clean glass partitions and mirrors without streaks",
+     "subtitle": "Max Power glass cleaner, 750 ml spray.",
+     "buttonLabel": "Get pricing",
+     "buttonLink": "#enquiry",
+     "desktopImage": "/brands/incleen/featured-3-desktop.webp",
+     "mobileImage": "/brands/incleen/featured-3-mobile.webp"
+    },
+    {
+     "title": "Keep family spaces fresh with Incleen sanitiser",
+     "subtitle": "Disinfectant sanitiser spray, 750 ml.",
+     "buttonLabel": "Get pricing",
+     "buttonLink": "#enquiry",
+     "desktopImage": "/brands/incleen/featured-4-desktop.webp",
+     "mobileImage": "/brands/incleen/featured-4-mobile.webp"
     }
    ]
   },
@@ -176,10 +223,19 @@
    "menuLabel": "Range",
    "layout": "4",
    "title": "The range",
-   "subtitle": "The products below are the core lines. Every spray is 750 ml and ready to use.",
+   "subtitle": "Ready-to-use 750 ml sprays, multipacks, cartons of 12 and bulk sizes for daily cleaning.",
    "linkLabel": "View on Amazon",
    "cardStyle": "plain",
+   "collapsible": true,
    "items": [
+    {
+     "name": "All purpose cleaner",
+     "alt": "Incleen all purpose cleaner, 750 ml spray",
+     "size": "750 ml spray",
+     "code": "",
+     "image": "/brands/incleen/in_all_purpose.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
     {
      "name": "Kitchen cleaner",
      "size": "750 ml spray",
@@ -235,9 +291,162 @@
      "code": "",
      "image": "/brands/incleen/in_cloth.webp",
      "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "All purpose cleaner",
+     "alt": "Incleen all purpose cleaner, 750 ml, pack of 2",
+     "size": "750 ml, pack of 2",
+     "code": "",
+     "image": "/brands/incleen/in_all_purpose_2pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Kitchen cleaner",
+     "alt": "Incleen kitchen cleaner, 750 ml, pack of 2",
+     "size": "750 ml, pack of 2",
+     "code": "",
+     "image": "/brands/incleen/in_kitchen_2pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Bathroom cleaner",
+     "alt": "Incleen bathroom cleaner, 750 ml, pack of 2",
+     "size": "750 ml, pack of 2",
+     "code": "",
+     "image": "/brands/incleen/in_bath_2pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Disinfectant sanitiser spray",
+     "alt": "Incleen disinfectant sanitiser spray, 750 ml, pack of 2",
+     "size": "750 ml, pack of 2",
+     "code": "",
+     "image": "/brands/incleen/in_sanit_2pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Trigger spray bundle",
+     "alt": "Incleen trigger spray bundle, 5 x 750 ml: kitchen, bathroom, all purpose, sanitiser, glass",
+     "size": "5 x 750 ml: kitchen, bathroom, all purpose, sanitiser, glass",
+     "code": "",
+     "image": "/brands/incleen/in_bundle_5pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "All purpose + kitchen cleaner",
+     "alt": "Incleen all purpose + kitchen cleaner, 2 x 500 ml",
+     "size": "2 x 500 ml",
+     "code": "",
+     "image": "/brands/incleen/in_ap_kitchen_500.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "All purpose + bathroom cleaner",
+     "alt": "Incleen all purpose + bathroom cleaner, 2 x 500 ml",
+     "size": "2 x 500 ml",
+     "code": "",
+     "image": "/brands/incleen/in_ap_bath_500.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "All purpose cleaner",
+     "alt": "Incleen all purpose cleaner, 750 ml, carton of 12",
+     "size": "750 ml, carton of 12",
+     "code": "",
+     "image": "/brands/incleen/in_all_purpose_12pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Kitchen cleaner",
+     "alt": "Incleen kitchen cleaner, 750 ml, carton of 12",
+     "size": "750 ml, carton of 12",
+     "code": "",
+     "image": "/brands/incleen/in_kitchen_12pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Bathroom cleaner",
+     "alt": "Incleen bathroom cleaner, 750 ml, carton of 12",
+     "size": "750 ml, carton of 12",
+     "code": "",
+     "image": "/brands/incleen/in_bath_12pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Glass cleaner",
+     "alt": "Incleen glass cleaner, 750 ml, carton of 12",
+     "size": "750 ml, carton of 12",
+     "code": "",
+     "image": "/brands/incleen/in_glass_12pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Disinfectant sanitiser spray",
+     "alt": "Incleen disinfectant sanitiser spray, 750 ml, carton of 12",
+     "size": "750 ml, carton of 12",
+     "code": "",
+     "image": "/brands/incleen/in_sanit_12pk.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Hand wash foam",
+     "alt": "Incleen hand wash foam, 5 L refill",
+     "size": "5 L refill",
+     "code": "",
+     "image": "/brands/incleen/in_handwash_5l.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
+    },
+    {
+     "name": "Multipurpose cleaner",
+     "alt": "Incleen multipurpose cleaner, 20 L bulk",
+     "size": "20 L bulk",
+     "code": "",
+     "image": "/brands/incleen/in_multipurpose_20l.webp",
+     "link": "https://www.amazon.ae/stores/page/99730AA1-364F-4003-9CD6-F959E7799A7B"
     }
    ],
    "note": "Pack sizes and variants as listed on the Incleen Amazon store. Trade customers can order by carton."
+  },
+  {
+   "id": "about",
+   "type": "about",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "about",
+   "menuLabel": "About",
+   "layout": "story",
+   "tag": "About Incleen",
+   "title": "Incleen: cleaning made simple",
+   "body": "Cleaning should be quick, not complicated. Incleen makes ready-to-use sprays for every surface, so teams can spray, wipe and move on, whether it is a home kitchen, an office pantry or a busy washroom.",
+   "image": "/brands/incleen/about-story.webp",
+   "imageAlt": "Two colleagues making coffee in a bright, clean office pantry",
+   "buttonLabel": "See the range",
+   "buttonLink": "#range",
+   "values": [
+    {
+     "icon": "spray",
+     "title": "Ready to use",
+     "text": "No mixing or diluting. Spray, wipe and move on."
+    },
+    {
+     "icon": "grid",
+     "title": "One range, every surface",
+     "text": "Kitchen, bathroom, glass and disinfectant sprays that work together."
+    },
+    {
+     "icon": "buildings",
+     "title": "Sizes for any site",
+     "text": "750 ml sprays up to 5 L and 20 L bulk refills."
+    },
+    {
+     "icon": "box",
+     "title": "Built for trade",
+     "text": "Cartons of 12 and multipacks for shelves and stock rooms."
+    }
+   ]
   },
   {
    "id": "business",
@@ -302,7 +511,7 @@
    "anchor": "enquiry",
    "layout": "split",
    "title": "Get trade pricing",
-   "subtitle": "Tell us what you need and roughly how much you use each month. We reply on WhatsApp with carton pricing and delivery terms.",
+   "subtitle": "Tell us what you need and roughly how much you use each month. We reply with carton pricing and order terms.",
    "businessTypes": [
     "Office or co-working",
     "Cleaning or facilities company",
@@ -312,15 +521,17 @@
     "Other"
    ],
    "productOptions": [
+    "All purpose",
     "Kitchen care",
     "Bathroom care",
     "Glass and surfaces",
     "Sanitiser",
-    "Sponges and cloths"
+    "Sponges and cloths",
+    "Bulk 5 L and 20 L"
    ],
    "volumeUnit": "cartons",
-   "buttonLabel": "Send on WhatsApp",
-   "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
+   "buttonLabel": "Send inquiry",
+   "successText": "Thank you. We will reply with pricing soon."
   },
   {
    "id": "amazon",
