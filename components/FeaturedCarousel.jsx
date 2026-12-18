@@ -77,7 +77,7 @@ export default function FeaturedCarousel({ slides = [] }) {
                       alt=""
                       fill
                       sizes="(max-width: 899px) 100vw, 1200px"
-                      unoptimized={isExternal(slide.desktopImage)}
+                      unoptimized
                       priority={k === 0}
                     />
                   ) : null}
@@ -88,7 +88,7 @@ export default function FeaturedCarousel({ slides = [] }) {
                       alt=""
                       fill
                       sizes="100vw"
-                      unoptimized={isExternal(slide.mobileImage || slide.desktopImage)}
+                      unoptimized
                       priority={k === 0}
                     />
                   ) : null}

@@ -40,22 +40,22 @@ function Hero({ s, site, enquiryId }) {
     const mob = s.mobileImage || s.desktopImage || s.wideImage || '';
     let media = null;
     if (wide || desk || mob) {
-      const { props: { srcSet: wideSrcSet } } = getImageProps({
+      const { props: wideProps } = getImageProps({
         src: wide,
         alt: s.imageAlt || s.title || site.name || '',
         width: 1920,
         height: 960,
         sizes: '100vw',
-        unoptimized: isExternal(wide),
+        unoptimized: true,
         priority: true,
       });
-      const { props: { srcSet: deskSrcSet } } = getImageProps({
+      const { props: deskProps } = getImageProps({
         src: desk,
         alt: s.imageAlt || s.title || site.name || '',
         width: 1440,
         height: 820,
         sizes: '100vw',
-        unoptimized: isExternal(desk),
+        unoptimized: true,
         priority: true,
       });
       const { props: mobProps } = getImageProps({
@@ -64,14 +64,14 @@ function Hero({ s, site, enquiryId }) {
         width: 900,
         height: 750,
         sizes: '100vw',
-        unoptimized: isExternal(mob),
+        unoptimized: true,
         priority: true,
       });
       media = (
         <div className="hero-media">
           <picture>
-            {wide ? <source media="(min-width: 1200px)" srcSet={wideSrcSet} /> : null}
-            {desk ? <source media="(min-width: 880px)" srcSet={deskSrcSet} /> : null}
+            {wide ? <source media="(min-width: 1200px)" srcSet={wideProps.srcSet || wideProps.src} /> : null}
+            {desk ? <source media="(min-width: 880px)" srcSet={deskProps.srcSet || deskProps.src} /> : null}
             <img {...mobProps} alt={s.imageAlt || s.title || site.name || ''} style={undefined} />
           </picture>
         </div>
@@ -151,9 +151,9 @@ function Categories({ s, site }) {
                     <Image
                       src={c.image}
                       alt={c.name || ''}
-                      width={400}
-                      height={300}
-                      unoptimized={isExternal(c.image)}
+                      width={800}
+                      height={600}
+                      unoptimized
                     />
                   ) : (
                     <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>
@@ -251,7 +251,7 @@ function About({ s }) {
               alt={s.imageAlt || s.title || 'About Incleen'}
               width={720}
               height={540}
-              unoptimized={isExternal(s.image)}
+              unoptimized
             />
           ) : null}
         </div>
@@ -402,7 +402,7 @@ export default function Site({ site, preview = false }) {
                   width={120}
                   height={Number(site.logoHeight) || 30}
                   style={{ height: `${site.logoHeight || 30}px`, width: 'auto' }}
-                  unoptimized={isExternal(site.logo)}
+                  unoptimized
                   priority
                 />
               ) : (
@@ -443,7 +443,7 @@ export default function Site({ site, preview = false }) {
               width={100}
               height={Math.max(20, (site.logoHeight || 30) - 6)}
               style={{ height: `${Math.max(20, (site.logoHeight || 30) - 6)}px`, width: 'auto' }}
-              unoptimized={isExternal(site.logo)}
+              unoptimized
             />
           ) : (
             <b>{site.name}</b>

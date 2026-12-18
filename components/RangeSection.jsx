@@ -2,8 +2,6 @@
 import { useState } from 'react';
 import Image from 'next/image';
 
-const isExternal = (u) => /^https?:\/\//i.test(u || '');
-
 export default function RangeSection({ s }) {
   const [expanded, setExpanded] = useState(false);
   const items = s.items || [];
@@ -37,10 +35,10 @@ export default function RangeSection({ s }) {
                 <Image
                   src={p.image}
                   alt={p.alt || p.name}
-                  width={240}
-                  height={180}
+                  width={480}
+                  height={360}
                   style={{ width: 'auto', height: 'auto', maxHeight: '92%', maxWidth: '90%' }}
-                  unoptimized={isExternal(p.image)}
+                  unoptimized
                 />
               ) : null}
               <i />
